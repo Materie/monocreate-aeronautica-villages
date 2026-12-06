@@ -1,0 +1,52 @@
+MonoCreate villages - installed dependency credits and scope
+
+This helper does not contain the dependencies' Java implementation, textures,
+models or whole building templates. Resource identifiers and runtime lookups
+refer to separately installed dependencies. Their content retains its own terms.
+These credits do not imply upstream endorsement or supply missing permissions.
+
+Minecraft - Mojang / Microsoft
+https://www.minecraft.net/
+Installed blocks, templates, registries and APIs are used at runtime. No game
+distribution rights are granted by the local MIT notice. Minecraft's own terms
+continue to apply; the current EULA was not independently re-reviewed here.
+
+ChoiceTheorem's Overhauled Village 3.6.4 - ChoiceTheorem
+https://modrinth.com/mod/ct-overhaul-village
+CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/
+Upstream permits modpack inclusion with credit/link. New custom plans exclude
+CTOV buildings; unsupported saved CTOV parents/children/processors now gracefully
+skip without rewriting saved records. Ordinary CTOV dependency/generation remains.
+No bundled extracted snapshots or private legacy provider. This policy change does
+not assert a new upstream grant or definitive clearance of all integration/outputs.
+
+Nature's Spirit 2.3.2-1.21.1 - Team Hibiscus
+https://modrinth.com/mod/natures-spirit
+Installed metadata says ARR. The exact installed village structures, pools and
+processor data match files covered by MIT in the upstream split license; the
+matching source and scope are summarized in DEPENDENCY-SCOPE.md in this source.
+The relevant MIT notice is retained in notices/natures-spirit-data-MIT.txt in source (META-INF/licenses/ in the JAR).
+This finding does not extend to ARR assets/model code or all NeoForge code.
+
+Chef's Delight 1.0.6 - Redstone Games
+https://modrinth.com/mod/chefs-delight
+Exact installed release declares MIT; a complete project-specific copyright
+notice/matching official source was not located in the bounded review. Installed
+templates are referenced at runtime, not bundled or relicensed by this helper.
+
+Create: Dynamic Village, installed file v0.5.1 / embedded version 0.5 - sudolev
+Credits supplied upstream: Ben001109, Fatasiangamer
+https://modrinth.com/mod/dynamic-village
+Exact release declares GPLv3; matching source for that historical binary was
+not established. The current 1.21.1 branch's later code is not a substitute.
+This helper references installed data through Minecraft APIs; it does not ship
+the mod's implementation/buildings/extracted snapshots. No blanket copyleft-scope
+determination is asserted merely because these are runtime references.
+
+Create and other installed block providers
+https://modrinth.com/mod/create
+User-built structures reference blocks/configuration from installed mods,
+including Create, Create Connected, Bits 'n' Bobs, Amendments and Macaw's Roofs.
+Those references do not embed the providers' textures/code. Retain the actual
+dependencies and their own notices/terms when distributing a pack. Build-time
+extracted Create libraries are compilation inputs, not shipped in this helper.

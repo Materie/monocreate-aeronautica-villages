@@ -1,0 +1,10 @@
+{
+  "assets": "All 49 prepared preferred asset bytes retained; no raw captures",
+  "authorship": "Local Materie contributions with AI assistance; existing LICENSE scope",
+  "parent_archives": {
+    "monocreate-villages-1.6.11-source.zip": "7d2a50ace508801b691a99a6cf251ff35584f603b09be0d9108e3990fc5b4bc8",
+    "monocreate-villages-1.6.11.jar": "7819b7e7a3919ffd1cc5d9f0d18bce443ac419258657e47ed01a14748df8d44d"
+  },
+  "scope": "Selected historical parent archive identities; not current member hashes",
+  "upstream_scope": "Retain PROVENANCE.md, DEPENDENCY-SCOPE.md and all scoped notices"
+}

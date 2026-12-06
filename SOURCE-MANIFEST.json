@@ -1,0 +1,657 @@
+{
+  "bytecode_edges": [
+    {
+      "markers": {
+        "// Method getOrCreateRaid:": 1,
+        "PoiManager.getInRange:": 1,
+        "Raid.isStarted:": 2
+      },
+      "method": "public net.minecraft.world.entity.raid.Raid createOrExtendRaid(net.minecraft.server.level.ServerPlayer, net.minecraft.core.BlockPos);",
+      "order": [
+        [
+          "PoiManager.getInRange:",
+          "// Method getOrCreateRaid:"
+        ],
+        [
+          "// Method getOrCreateRaid:",
+          "Raid.absorbRaidOmen:"
+        ]
+      ],
+      "owner": "net.minecraft.world.entity.raid.Raids"
+    },
+    {
+      "markers": {
+        "// Method moveRaidCenterToNearbyVillageSection:": 1,
+        "// Method shouldSpawnGroup:": 1,
+        "// Method spawnGroup:": 1
+      },
+      "method": "public void tick();",
+      "order": [],
+      "owner": "net.minecraft.world.entity.raid.Raid"
+    },
+    {
+      "markers": {
+        "// Method joinRaid:": 2,
+        "// Method setLeader:": 1
+      },
+      "method": "private void spawnGroup(net.minecraft.core.BlockPos);",
+      "order": [
+        [
+          "// Method setLeader:",
+          "// Method joinRaid:"
+        ]
+      ],
+      "owner": "net.minecraft.world.entity.raid.Raid"
+    },
+    {
+      "markers": {
+        "// Method addWaveMob:": 1,
+        "Raider.setCurrentRaid:": 1
+      },
+      "method": "public void joinRaid(int, net.minecraft.world.entity.raid.Raider, net.minecraft.core.BlockPos, boolean);",
+      "order": [
+        [
+          "// Method addWaveMob:",
+          "Raider.setCurrentRaid:"
+        ]
+      ],
+      "owner": "net.minecraft.world.entity.raid.Raid"
+    },
+    {
+      "markers": {
+        "Field center:": 1
+      },
+      "method": "private void setCenter(net.minecraft.core.BlockPos);",
+      "order": [],
+      "owner": "net.minecraft.world.entity.raid.Raid"
+    },
+    {
+      "markers": {
+        "ServerLevel.getHeight:": 1
+      },
+      "method": "private net.minecraft.core.BlockPos findRandomSpawnPos(int, int);",
+      "order": [],
+      "owner": "net.minecraft.world.entity.raid.Raid"
+    },
+    {
+      "markers": {
+        "// Method getTotalRaidersAlive:": 1
+      },
+      "method": "private boolean shouldSpawnGroup();",
+      "order": [],
+      "owner": "net.minecraft.world.entity.raid.Raid"
+    }
+  ],
+  "contracts": {
+    "net.minecraft.world.entity.LivingEntity": [
+      "public boolean onClimbable();",
+      "descriptor: ()Z"
+    ],
+    "net.minecraft.world.entity.ai.control.JumpControl": [
+      "public void tick();",
+      "descriptor: ()V"
+    ]
+  },
+  "java_files": [
+    "src/main/java/local/monocreate/villages/AuthoredPerimeter.java",
+    "src/main/java/local/monocreate/villages/BuildingCatalog.java",
+    "src/main/java/local/monocreate/villages/CatalogValidation.java",
+    "src/main/java/local/monocreate/villages/CornerAccess.java",
+    "src/main/java/local/monocreate/villages/DenseVillageLayout.java",
+    "src/main/java/local/monocreate/villages/FenceSafety.java",
+    "src/main/java/local/monocreate/villages/FortPreviewCommand.java",
+    "src/main/java/local/monocreate/villages/FortifiedTargets.java",
+    "src/main/java/local/monocreate/villages/FortifiedVillageCommand.java",
+    "src/main/java/local/monocreate/villages/GateMechanics.java",
+    "src/main/java/local/monocreate/villages/GateScanQueue.java",
+    "src/main/java/local/monocreate/villages/PenStockingRules.java",
+    "src/main/java/local/monocreate/villages/PlannedFenceSafety.java",
+    "src/main/java/local/monocreate/villages/PortableBlockData.java",
+    "src/main/java/local/monocreate/villages/ProtectionGeometry.java",
+    "src/main/java/local/monocreate/villages/ProtectionIndex.java",
+    "src/main/java/local/monocreate/villages/RegionalRaidPolicy.java",
+    "src/main/java/local/monocreate/villages/RegionalRaids.java",
+    "src/main/java/local/monocreate/villages/RuntimeBuildingDiscovery.java",
+    "src/main/java/local/monocreate/villages/SavedVillagePlan.java",
+    "src/main/java/local/monocreate/villages/SupportedVillageView.java",
+    "src/main/java/local/monocreate/villages/TemplateAttachments.java",
+    "src/main/java/local/monocreate/villages/TemplateDetails.java",
+    "src/main/java/local/monocreate/villages/TownSquare.java",
+    "src/main/java/local/monocreate/villages/VillageConfig.java",
+    "src/main/java/local/monocreate/villages/VillageRules.java",
+    "src/main/java/local/monocreate/villages/VillageWorldgen.java",
+    "src/main/java/local/monocreate/villages/WalledLayout.java",
+    "src/main/java/local/monocreate/villages/WalledVillagePiece.java",
+    "src/main/java/local/monocreate/villages/WalledVillageStructure.java",
+    "src/main/java/local/monocreate/villages/WindowClimbingRules.java",
+    "src/main/java/local/monocreate/villages/WindowClimbingSafety.java",
+    "src/main/java/local/monocreate/villages/ZonedVillages.java",
+    "src/main/java/local/monocreate/villages/mixin/ChunkGeneratorMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/JumpControlMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/LivingEntityMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/RegionalRaidMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/RegionalRaidsMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/StructureManagerAccess.java",
+    "src/main/java/local/monocreate/villages/mixin/WalkNodeEvaluatorMixin.java",
+    "src/main/java/local/monocreate/villages/WalledSearchCursor.java",
+    "src/main/java/local/monocreate/villages/WalledVillageSearch.java",
+    "src/main/java/local/monocreate/villages/mixin/AsyncSearchChunkAccess.java"
+  ],
+  "java_tests": [
+    {
+      "args": [],
+      "main": "GateScanQueueTest",
+      "sources": [
+        "tests/GateScanQueueTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "FenceSafetyTest",
+      "sources": [
+        "tests/FenceSafetyTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "WindowClimbingRulesTest",
+      "sources": [
+        "tests/WindowClimbingRulesTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "PenStockingTest",
+      "sources": [
+        "tests/PenStockingTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "local.monocreate.villages.SavedPlanTest",
+      "sources": [
+        "tests/SavedPlanTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "local.monocreate.villages.SupportedViewTest",
+      "sources": [
+        "tests/SupportedViewTest.java"
+      ]
+    },
+    {
+      "args": [
+        "{output}"
+      ],
+      "main": "local.monocreate.villages.ProtectionPrototypeTest",
+      "sources": [
+        "tests/ProtectionPrototypeTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "local.monocreate.villages.RegionalRaidPolicyTest",
+      "sources": [
+        "tests/RegionalRaidPolicyTest.java"
+      ]
+    },
+    {
+      "args": [],
+      "main": "local.monocreate.villages.WalledSearchCursorTest",
+      "sources": [
+        "tests/WalledSearchCursorTest.java"
+      ]
+    }
+  ],
+  "name": "monocreate-aeronautica-villages-1.6.12",
+  "resources": [
+    {
+      "archive": "META-INF/MANIFEST.MF",
+      "sha256": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+      "source": "src/main/resources/META-INF/MANIFEST.MF"
+    },
+    {
+      "archive": "META-INF/LICENSE",
+      "sha256": "9ddec7667d8870774b0818e61ec99e603085b8288d78a66dce6d8c60bc051f8d",
+      "source": "LICENSE"
+    },
+    {
+      "archive": "META-INF/PROVENANCE.md",
+      "sha256": "b3efe6fd0422fcebe64ddc0d57a6d0352ee4f1ec4706896bf8f4b555d6fe84f4",
+      "source": "PROVENANCE.md"
+    },
+    {
+      "archive": "META-INF/THIRD-PARTY-NOTICES.txt",
+      "sha256": "07a23b8e08de273d5c30b75540aa9d95cb24af70c4070818fde04eb12b0b570d",
+      "source": "THIRD-PARTY-NOTICES.txt"
+    },
+    {
+      "archive": "META-INF/licenses/natures-spirit-data-MIT.txt",
+      "sha256": "42adbca87dd4ae3a87f0a0492c83bba64c8fbefb56043bc2041734dca5e3b74b",
+      "source": "notices/natures-spirit-data-MIT.txt"
+    },
+    {
+      "archive": "monocreate-villages.mixins.json",
+      "sha256": "2e8bca6b36c42a0fb6a1f6bc9081037f3b930a4a89dc7ffc1b416a7b9e56b429",
+      "source": "src/main/resources/monocreate-villages.mixins.json"
+    },
+    {
+      "archive": "META-INF/neoforge.mods.toml",
+      "sha256": "1e3c7bed4908f41e587f9e298672190e22c2cbbed1ae859139b6ab41cfa342ab",
+      "source": "src/main/resources/META-INF/neoforge.mods.toml"
+    },
+    {
+      "archive": "data/monocreate_villages/worldgen/structure/walled_village.json",
+      "sha256": "eae39184be3186fb2df9120b4eb72ee948de94fe6cc40edc8808a663d78832a6",
+      "source": "src/main/resources/data/monocreate_villages/worldgen/structure/walled_village.json"
+    },
+    {
+      "archive": "data/monocreate_villages/worldgen/structure_set/walled_villages.json",
+      "sha256": "396069144a0cbcdcf1834182db91c24788bf9addd4505b3a37c8f2465a6fbc3e",
+      "source": "src/main/resources/data/monocreate_villages/worldgen/structure_set/walled_villages.json"
+    },
+    {
+      "archive": "data/monocreate_villages/tags/worldgen/biome/walled_village.json",
+      "sha256": "9f2e4f8badf95943949561ad484da182fdf2a83e17dd3da3a0f5726e57ca7d3c",
+      "source": "src/main/resources/data/monocreate_villages/tags/worldgen/biome/walled_village.json"
+    },
+    {
+      "archive": "data/monocreate_villages/tags/worldgen/structure/walled_villages.json",
+      "sha256": "286d081f51a08f12edd09495d101716dcdb08748244c529296db6b7eae070324",
+      "source": "src/main/resources/data/monocreate_villages/tags/worldgen/structure/walled_villages.json"
+    },
+    {
+      "archive": "data/minecraft/tags/worldgen/structure/village.json",
+      "sha256": "6faed53613b7ed8093d4435d2e86039aa22b90f4a28c0f831bcf5427815e7625",
+      "source": "src/main/resources/data/minecraft/tags/worldgen/structure/village.json"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/farm_5x5.nbt",
+      "sha256": "ae764b4be8c1b80893c82d9581c7f4127394fc3b3f913e52ac4bba88d0e375db",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/farm_5x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/farm_3x5.nbt",
+      "sha256": "b58e1b89dfa13747f887f6b5f6869e223b4ecbf3ea92e5a6018ee11822797488",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/farm_3x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/pen_4x4.nbt",
+      "sha256": "a6bdaefa8ac9aa3d5c257495f2d1fe730eff73d507821506bcdd515e82074888",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/pen_4x4.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/garden_3x3.nbt",
+      "sha256": "e394c5082195c3f9f26f9f7a44135d8d00ea4d13acce212d959dcc91519560b5",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/garden_3x3.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/plains/farm_5x5.nbt",
+      "sha256": "ae764b4be8c1b80893c82d9581c7f4127394fc3b3f913e52ac4bba88d0e375db",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/farm_5x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/plains/farm_3x5.nbt",
+      "sha256": "b58e1b89dfa13747f887f6b5f6869e223b4ecbf3ea92e5a6018ee11822797488",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/farm_3x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/plains/pen_4x4.nbt",
+      "sha256": "a6bdaefa8ac9aa3d5c257495f2d1fe730eff73d507821506bcdd515e82074888",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/pen_4x4.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/plains/flowers_0.nbt",
+      "sha256": "e394c5082195c3f9f26f9f7a44135d8d00ea4d13acce212d959dcc91519560b5",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/flowers_0.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/plains/flowers_1.nbt",
+      "sha256": "b40efc70ed542f3a5d7c539d00091e9174bd5fc252e7596752cde2bd413bd63a",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/flowers_1.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/plains/flowers_2.nbt",
+      "sha256": "fd20e349c78410181664ac8ce1829939f6be3974cfd1712bb3535eb554b74569",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/flowers_2.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/desert/farm_5x5.nbt",
+      "sha256": "6475113129909a142192fbd596f5252a3be0523ed443d54f88afee45d9aef4eb",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/farm_5x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/desert/farm_3x5.nbt",
+      "sha256": "7e713b76beb8c4b423e29e2f25bbfe93add9726d1ea3466e92093f6991490aaf",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/farm_3x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/desert/pen_4x4.nbt",
+      "sha256": "dcf94c6f477e79ecbd175c12212994b05670ab5cb05e3046d1cd99ec6b8bb3e6",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/pen_4x4.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/desert/flowers_0.nbt",
+      "sha256": "e394c5082195c3f9f26f9f7a44135d8d00ea4d13acce212d959dcc91519560b5",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/flowers_0.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/desert/flowers_1.nbt",
+      "sha256": "b40efc70ed542f3a5d7c539d00091e9174bd5fc252e7596752cde2bd413bd63a",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/flowers_1.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/desert/flowers_2.nbt",
+      "sha256": "fd20e349c78410181664ac8ce1829939f6be3974cfd1712bb3535eb554b74569",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/flowers_2.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/savanna/farm_5x5.nbt",
+      "sha256": "14706d735f1453e1b4f7fcb79a350e45f850dfecbcf494bd51e8e6385402337f",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/farm_5x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/savanna/farm_3x5.nbt",
+      "sha256": "7a1b136eaa213661ac56352536827bea57584e23bb4c19fe7d2ef9fda267b32e",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/farm_3x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/savanna/pen_4x4.nbt",
+      "sha256": "c4fea9890fcf59a74dd035d0fd19e40b787eba107991c2fabf4d4d442351480e",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/pen_4x4.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_0.nbt",
+      "sha256": "e394c5082195c3f9f26f9f7a44135d8d00ea4d13acce212d959dcc91519560b5",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_0.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_1.nbt",
+      "sha256": "b40efc70ed542f3a5d7c539d00091e9174bd5fc252e7596752cde2bd413bd63a",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_1.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_2.nbt",
+      "sha256": "fd20e349c78410181664ac8ce1829939f6be3974cfd1712bb3535eb554b74569",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_2.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/snowy/farm_5x5.nbt",
+      "sha256": "85379a2ef24ea3bed8c12b008960dc410fac801964912d5af6393d7b3cc75864",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/farm_5x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/snowy/farm_3x5.nbt",
+      "sha256": "91253760702aa03df10694e56990793fc4f4adc5061812aee92600499c257ee9",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/farm_3x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/snowy/pen_4x4.nbt",
+      "sha256": "5124a78d7729aa7e39766ecb001d23ed5bfcb8c233c2d9987bfa1f8700d40f96",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/pen_4x4.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_0.nbt",
+      "sha256": "e394c5082195c3f9f26f9f7a44135d8d00ea4d13acce212d959dcc91519560b5",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_0.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_1.nbt",
+      "sha256": "b40efc70ed542f3a5d7c539d00091e9174bd5fc252e7596752cde2bd413bd63a",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_1.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_2.nbt",
+      "sha256": "fd20e349c78410181664ac8ce1829939f6be3974cfd1712bb3535eb554b74569",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_2.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/taiga/farm_5x5.nbt",
+      "sha256": "53b8817f5d9cf6811049423b4e77b7ba259cecac4731e35ac0ca1d059c001a38",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/farm_5x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/taiga/farm_3x5.nbt",
+      "sha256": "91df5c819bd929990cf1927d91b3a5f4d9d6f32ae129cf265157a52ac00dfb0d",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/farm_3x5.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/taiga/pen_4x4.nbt",
+      "sha256": "c9c2a2c9738ee07718b07058839a4fcdc102890e31b14b46f334c213ed6f113e",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/pen_4x4.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_0.nbt",
+      "sha256": "e394c5082195c3f9f26f9f7a44135d8d00ea4d13acce212d959dcc91519560b5",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_0.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_1.nbt",
+      "sha256": "b40efc70ed542f3a5d7c539d00091e9174bd5fc252e7596752cde2bd413bd63a",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_1.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_2.nbt",
+      "sha256": "fd20e349c78410181664ac8ce1829939f6be3974cfd1712bb3535eb554b74569",
+      "source": "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_2.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/v1/gatehouse.nbt",
+      "sha256": "c1cfa28c272e7941cc850d3ad37fa6873c6826289c491e339b05dc278569dd84",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/v1/gatehouse.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/v1/wall_high.nbt",
+      "sha256": "2f1efc4b39a2602339a9b27c1fd65b8ff909c286c8d74dd7311aae0ea5a5d666",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/v1/wall_high.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/v1/wall_low.nbt",
+      "sha256": "267d8653fe48402f25e2e095f0c93f7af5a34ebf56b05544b57f304d8d5a310e",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/v1/wall_low.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/v1/corner.nbt",
+      "sha256": "12910a848f36ad6849c58976a3ae81eab84d04943d171fe94029b40bdd48ec76",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/v1/corner.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/v1/wall_straight.nbt",
+      "sha256": "7e1a98643c2c642a683d6253afebf96f6b2d9d64fd716fedd577212536b693f7",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/v1/wall_straight.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/square_v1/well.nbt",
+      "sha256": "6731ce56d213311e7261389cbeb71676ce439523a1718e460d7b834051811550",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/square_v1/well.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/square_v1/lamp_nw.nbt",
+      "sha256": "60eae4ac8b8f434423eda604f8b60618b3c78fe4b457bd4423d474c69479e719",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_nw.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/square_v1/lamp_ne.nbt",
+      "sha256": "51138e0a1cd038867068d5adc176a5ce51adc6156cb99746b1ef6fd1f2029a2f",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_ne.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/square_v1/lamp_sw.nbt",
+      "sha256": "fe2603f4a3d71e4df41091ab0b8c11721cee86ddec267a6f42a0061d1e40c209",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_sw.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/square_v1/lamp_se.nbt",
+      "sha256": "6437d3479043f6dcc2db5809678344b9dfa4be8933296f13ef148953c844fb89",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_se.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/access_v1/stairs.nbt",
+      "sha256": "4573cd4a3f50b8d861d0e15c465e3a061c9752530ca1871d0f7ecb29f44a1653",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/access_v1/stairs.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/access_v1/rail_north.nbt",
+      "sha256": "733f37534a8f8d048957bd5d2d9b20fa637ea2e0a5c50ed692eed378eda9d0cb",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_north.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/access_v1/rail_east.nbt",
+      "sha256": "d4dfb556dbcb96cbb7ff644870da23d45184ee954ce918b5305c9cb6b6b08475",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_east.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/access_v1/rail_south.nbt",
+      "sha256": "4edcfad70f6ee33c7ab5719423e871f0ace7dfc2c64259c6d30c9877df060ae3",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_south.nbt"
+    },
+    {
+      "archive": "data/monocreate_villages/structure/authored/access_v1/rail_west.nbt",
+      "sha256": "2f1d13e876520a214b674e6db5d0e38200af8a55492437643a256becbd489f57",
+      "source": "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_west.nbt"
+    },
+    {
+      "archive": "META-INF/RELEASE-NOTES.md",
+      "sha256": "6d63fe68a18a0db025aab61fbc68862a3a156a325533f0c4f23b3acfa33b1210",
+      "source": "RELEASE-NOTES.md"
+    },
+    {
+      "archive": "META-INF/PACKAGING-PROVENANCE.json",
+      "sha256": "d6345a2a856e02546042e0a3831f7f4ecad9709f3210c2bb54683ef0a7222c85",
+      "source": "PACKAGING-PROVENANCE.json"
+    }
+  ],
+  "source_files": [
+    "BUILD-DEPENDENCIES.json",
+    "DEPENDENCY-SCOPE.md",
+    "EXPORT-PROVENANCE.json",
+    "INFILL-SPECIFICATION.md",
+    "LICENSE",
+    "PACKAGING-PROVENANCE.json",
+    "PROVENANCE.md",
+    "README.md",
+    "RELEASE-NOTES.md",
+    "SOURCE-MANIFEST.json",
+    "THIRD-PARTY-NOTICES.txt",
+    "authored_infill.py",
+    "build.py",
+    "generate_assets.py",
+    "nbt_codec.py",
+    "notices/natures-spirit-data-MIT.txt",
+    "src/main/java/local/monocreate/villages/AuthoredPerimeter.java",
+    "src/main/java/local/monocreate/villages/BuildingCatalog.java",
+    "src/main/java/local/monocreate/villages/CatalogValidation.java",
+    "src/main/java/local/monocreate/villages/CornerAccess.java",
+    "src/main/java/local/monocreate/villages/DenseVillageLayout.java",
+    "src/main/java/local/monocreate/villages/FenceSafety.java",
+    "src/main/java/local/monocreate/villages/FortPreviewCommand.java",
+    "src/main/java/local/monocreate/villages/FortifiedTargets.java",
+    "src/main/java/local/monocreate/villages/FortifiedVillageCommand.java",
+    "src/main/java/local/monocreate/villages/GateMechanics.java",
+    "src/main/java/local/monocreate/villages/GateScanQueue.java",
+    "src/main/java/local/monocreate/villages/PenStockingRules.java",
+    "src/main/java/local/monocreate/villages/PlannedFenceSafety.java",
+    "src/main/java/local/monocreate/villages/PortableBlockData.java",
+    "src/main/java/local/monocreate/villages/ProtectionGeometry.java",
+    "src/main/java/local/monocreate/villages/ProtectionIndex.java",
+    "src/main/java/local/monocreate/villages/RegionalRaidPolicy.java",
+    "src/main/java/local/monocreate/villages/RegionalRaids.java",
+    "src/main/java/local/monocreate/villages/RuntimeBuildingDiscovery.java",
+    "src/main/java/local/monocreate/villages/SavedVillagePlan.java",
+    "src/main/java/local/monocreate/villages/SupportedVillageView.java",
+    "src/main/java/local/monocreate/villages/TemplateAttachments.java",
+    "src/main/java/local/monocreate/villages/TemplateDetails.java",
+    "src/main/java/local/monocreate/villages/TownSquare.java",
+    "src/main/java/local/monocreate/villages/VillageConfig.java",
+    "src/main/java/local/monocreate/villages/VillageRules.java",
+    "src/main/java/local/monocreate/villages/VillageWorldgen.java",
+    "src/main/java/local/monocreate/villages/WalledLayout.java",
+    "src/main/java/local/monocreate/villages/WalledSearchCursor.java",
+    "src/main/java/local/monocreate/villages/WalledVillagePiece.java",
+    "src/main/java/local/monocreate/villages/WalledVillageSearch.java",
+    "src/main/java/local/monocreate/villages/WalledVillageStructure.java",
+    "src/main/java/local/monocreate/villages/WindowClimbingRules.java",
+    "src/main/java/local/monocreate/villages/WindowClimbingSafety.java",
+    "src/main/java/local/monocreate/villages/ZonedVillages.java",
+    "src/main/java/local/monocreate/villages/mixin/AsyncSearchChunkAccess.java",
+    "src/main/java/local/monocreate/villages/mixin/ChunkGeneratorMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/JumpControlMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/LivingEntityMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/RegionalRaidMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/RegionalRaidsMixin.java",
+    "src/main/java/local/monocreate/villages/mixin/StructureManagerAccess.java",
+    "src/main/java/local/monocreate/villages/mixin/WalkNodeEvaluatorMixin.java",
+    "src/main/resources/META-INF/MANIFEST.MF",
+    "src/main/resources/META-INF/neoforge.mods.toml",
+    "src/main/resources/data/minecraft/tags/worldgen/structure/village.json",
+    "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_east.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_north.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_south.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/access_v1/rail_west.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/access_v1/stairs.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_ne.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_nw.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_se.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/square_v1/lamp_sw.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/square_v1/well.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/v1/corner.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/v1/gatehouse.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/v1/wall_high.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/v1/wall_low.nbt",
+    "src/main/resources/data/monocreate_villages/structure/authored/v1/wall_straight.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/farm_3x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/farm_5x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/flowers_0.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/flowers_1.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/flowers_2.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/desert/pen_4x4.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/farm_3x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/farm_5x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/flowers_0.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/flowers_1.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/flowers_2.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/plains/pen_4x4.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/farm_3x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/farm_5x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_0.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_1.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/flowers_2.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/savanna/pen_4x4.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/farm_3x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/farm_5x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_0.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_1.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/flowers_2.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/snowy/pen_4x4.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/farm_3x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/farm_5x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_0.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_1.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/flowers_2.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/authored_v2/taiga/pen_4x4.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/farm_3x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/farm_5x5.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/garden_3x3.nbt",
+    "src/main/resources/data/monocreate_villages/structure/infill/pen_4x4.nbt",
+    "src/main/resources/data/monocreate_villages/tags/worldgen/biome/walled_village.json",
+    "src/main/resources/data/monocreate_villages/tags/worldgen/structure/walled_villages.json",
+    "src/main/resources/data/monocreate_villages/worldgen/structure/walled_village.json",
+    "src/main/resources/data/monocreate_villages/worldgen/structure_set/walled_villages.json",
+    "src/main/resources/monocreate-villages.mixins.json",
+    "test_assets.py",
+    "test_layout7_boundary.py",
+    "test_preview_portability.py",
+    "test_search_contract.py",
+    "tests/FenceSafetyTest.java",
+    "tests/GateScanQueueTest.java",
+    "tests/PenStockingTest.java",
+    "tests/ProtectionPrototypeTest.java",
+    "tests/RegionalRaidPolicyTest.java",
+    "tests/SavedPlanTest.java",
+    "tests/SupportedViewTest.java",
+    "tests/WalledSearchCursorTest.java",
+    "tests/WindowClimbingRulesTest.java",
+    "verify_hooks.py"
+  ]
+}

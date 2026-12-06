@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie command-only repair with AI assistance",
+  "date": "2026-12-02",
+  "canonical_stem": "monocreate-aeronautica-villages-1.6.12",
+  "canonical_title": "MonoCreate Aeronautica Villages",
+  "parent_archives": {
+    "monocreate-aeronautica-villages-1.6.11-source.zip": "3fc6e33983451c9d83b4c390172acb058150177282181fbb7513d6a9aa409cc7",
+    "monocreate-aeronautica-villages-1.6.11.jar": "a95288f469a4d47d055e13054493ce7475b9913d70038a372c6b8b03b9396d5f"
+  },
+  "license_scope": "Retain all parent licenses/notices; new original logic is local MIT",
+  "scope": "Tick-sliced walled inspection command only; generation/layout/assets unchanged",
+  "installed": false,
+  "published": false,
+  "runtime_acceptance": "See private exact-artifact runtime evidence; not implied by source packaging"
+}

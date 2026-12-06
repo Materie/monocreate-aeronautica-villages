@@ -1,0 +1,7 @@
+{
+  "type": "monocreate_villages:walled_village",
+  "biomes": "#monocreate_villages:walled_village",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}
