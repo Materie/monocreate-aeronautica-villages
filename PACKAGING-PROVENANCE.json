@@ -11,5 +11,17 @@
   "scope": "Tick-sliced walled inspection command only; generation/layout/assets unchanged",
   "installed": false,
   "published": false,
-  "runtime_acceptance": "See private exact-artifact runtime evidence; not implied by source packaging"
+  "runtime_acceptance": "See private exact-artifact runtime evidence; not implied by source packaging",
+  "bounded_loader_declaration_fix": {
+    "date": "2026-12-06",
+    "authorship": "Original Materie/AI-assisted packaging metadata; scoped MIT",
+    "parent_version": "1.6.12",
+    "version": "1.6.13",
+    "parent_runtime_sha256": "969a848795cb2acb80e076a8c6a7ad125dd89060f52d86c2d9d9c78cd5031637",
+    "parent_source_sha256": "b57f662f38496300a503843436cad74340dfa427c19bac306f02488817087246",
+    "before": "[21.1.265]",
+    "after": "[21.1.265,21.1.266]",
+    "scope": "Loader declaration and public component version only; Java and gameplay resources unchanged. Runtime 266 acceptance pending.",
+    "licenses": "Existing scoped licenses/notices/matching source retained; no new upstream copying or grant"
+  }
 }

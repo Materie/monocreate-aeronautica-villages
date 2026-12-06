@@ -45,7 +45,7 @@ python -B build.py --libraries /path/to/libraries --mods /path/to/dependencies -
 
 Quote paths on Windows. Output must be empty. The builder freshly compiles explicit
 production inputs, runs the manifest's offline tests/bytecode checks, and emits
-`monocreate-aeronautica-villages-1.6.12.jar` and `monocreate-aeronautica-villages-1.6.12-source.zip`.
+`monocreate-aeronautica-villages-1.6.13.jar` and `monocreate-aeronautica-villages-1.6.13-source.zip`.
 Extract the source ZIP and repeat these commands with the same toolchain/dependencies.
 Build logs/results are private, not release payload. No download/install/game launch,
 config lookup, world access or migration is performed.
@@ -68,10 +68,21 @@ This candidate is not installed, runtime-accepted or approved for publication.
 
 ## Canonical packaging
 
-Canonical build stem: `monocreate-aeronautica-villages-1.6.12`. The walled inspection
+Canonical build stem: `monocreate-aeronautica-villages-1.6.13`. The walled inspection
 command is repaired; runtime IDs, dependency pins, saved data and generation are preserved.
 Output must be empty; both binary/data downloads and matching source
 must retain all scoped licenses/notices. PACKAGING-PROVENANCE.json records
 parent hashes. Historical export records describe parents, not current hashes.
 Source-only build/test instructions above use external dependencies only.
 No publication, installation or runtime acceptance is implied.
+
+
+## Loader declaration repair — 1.6.13
+
+Original Materie/AI-assisted metadata/documentation change, 2026-12-06, scoped MIT.
+NeoForge requirement is now `[21.1.265,21.1.266]`, not an unbounded future-version claim.
+Gameplay Java and functional resources are unchanged. The build remains pinned to
+the retained NeoForge 265 compile inputs; broader declaration is NOT runtime proof.
+Keep existing licenses/notices and distribute this exact matching preferred source.
+Outputs: `monocreate-aeronautica-villages-1.6.13.jar` and `monocreate-aeronautica-villages-1.6.13-source.zip`.
+Actual full-pack 266 startup/gameplay acceptance is still pending.

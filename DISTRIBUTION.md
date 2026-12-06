@@ -52,3 +52,14 @@ Use the exact Minecraft/NeoForge/dependency versions described by the component
 source. Packaging/build evidence does not certify every gameplay path or an
 existing world's safe migration. Do not combine older same-ID helper JARs
 with their replacements.
+
+
+## Loader declaration repair — 1.6.13
+
+Original Materie/AI-assisted metadata/documentation change, 2026-12-06, scoped MIT.
+NeoForge requirement is now `[21.1.265,21.1.266]`, not an unbounded future-version claim.
+Gameplay Java and functional resources are unchanged. The build remains pinned to
+the retained NeoForge 265 compile inputs; broader declaration is NOT runtime proof.
+Keep existing licenses/notices and distribute this exact matching preferred source.
+Outputs: `monocreate-aeronautica-villages-1.6.13.jar` and `monocreate-aeronautica-villages-1.6.13-source.zip`.
+Actual full-pack 266 startup/gameplay acceptance is still pending.

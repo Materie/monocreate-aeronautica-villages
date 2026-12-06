@@ -204,7 +204,7 @@
       ]
     }
   ],
-  "name": "monocreate-aeronautica-villages-1.6.12",
+  "name": "monocreate-aeronautica-villages-1.6.13",
   "resources": [
     {
       "archive": "META-INF/MANIFEST.MF",
@@ -238,7 +238,7 @@
     },
     {
       "archive": "META-INF/neoforge.mods.toml",
-      "sha256": "1e3c7bed4908f41e587f9e298672190e22c2cbbed1ae859139b6ab41cfa342ab",
+      "sha256": "5a9a2ade88f1a948c5140707a9a42df36c33f7d16aac7759f6338881a98d8bf6",
       "source": "src/main/resources/META-INF/neoforge.mods.toml"
     },
     {
@@ -518,7 +518,7 @@
     },
     {
       "archive": "META-INF/PACKAGING-PROVENANCE.json",
-      "sha256": "d6345a2a856e02546042e0a3831f7f4ecad9709f3210c2bb54683ef0a7222c85",
+      "sha256": "c4a9caf0f4b859ca91d7386d3521ca2adddc48b0872805020e0be362bee8d20a",
       "source": "PACKAGING-PROVENANCE.json"
     }
   ],
